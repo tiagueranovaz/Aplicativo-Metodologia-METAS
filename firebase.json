@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    {
+    "site": "metodoloia-meta-24515",
+    "public": "public",    
+   {
+      "region": "us-central1"
+    }
+  }
+}
